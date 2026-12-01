@@ -1,5 +1,5 @@
 {
-  "total_visits": 315,
+  "total_visits": 316,
   "unique_visitors": 201,
   "regions": {
     "JP / 13 / Tokyo": 23,
@@ -27,7 +27,7 @@
     "TW / TXG / Taichung": 2,
     "United States / Alabama / Auburn": 2,
     "US / CO / Colorado Springs": 3,
-    "US / IA / Council Bluffs": 17,
+    "US / IA / Council Bluffs": 18,
     "CN / Tokyo / Asagaya-minami": 6,
     "Singapore / Unknown / Singapore": 3,
     "United States / Washington / Moses Lake": 2,
@@ -98,7 +98,7 @@
   "countries": {
     "JP": 30,
     "SG": 94,
-    "US": 102,
+    "US": 103,
     "HK": 16,
     "GB": 2,
     "United States": 19,
@@ -118,6 +118,19 @@
     "DE": 6
   },
   "recent_visits": [
+    {
+      "time": "2026-12-01T20:22:13.766Z",
+      "country": "US",
+      "region": "IA",
+      "city": "Council Bluffs",
+      "timezone": "America/Chicago",
+      "latitude": 41.2591,
+      "longitude": -95.8517,
+      "path": "/",
+      "referrer": "Direct",
+      "device_type": "desktop",
+      "visitor": "361c89affaec"
+    },
     {
       "time": "2026-12-01T10:22:30.152Z",
       "country": "CN",
@@ -1404,19 +1417,6 @@
       "referrer": "cn.bing.com",
       "device_type": "mobile",
       "visitor": "c0b0f4f612a7"
-    },
-    {
-      "time": "2026-10-30T11:52:25.828Z",
-      "country": "United States",
-      "region": "Colorado",
-      "city": "Dallas",
-      "timezone": "America/Chicago",
-      "latitude": 39.7391,
-      "longitude": -104.9866,
-      "path": "/",
-      "referrer": "Direct",
-      "device_type": "desktop",
-      "visitor": "3bcff8d51135"
     }
   ],
   "daily_visits": {
@@ -1473,14 +1473,14 @@
     "2026-11-24": 1,
     "2026-11-27": 1,
     "2026-11-28": 1,
-    "2026-12-01": 2
+    "2026-12-01": 3
   },
   "pages": {
     "/visitor-insights.html": 4,
-    "/": 311
+    "/": 312
   },
   "referrers": {
-    "Direct": 261,
+    "Direct": 262,
     "weixin110.qq.com": 12,
     "www.linkedin.com": 16,
     "com.linkedin.android": 1,
@@ -1495,7 +1495,7 @@
     "www.bing.com": 3
   },
   "devices": {
-    "desktop": 227,
+    "desktop": 228,
     "mobile": 88
   },
   "visitor_hashes": {
@@ -1701,7 +1701,7 @@
     "48757d3f5df8ce49b653fa598ca1206c1e42c0bc46d566de659694d18819080b": "2026-10-01T14:08:48.107Z",
     "9fea41a6a2cbe605dc1bd4c5abf7987c0a6d492c458180fa19cc20a835e81ca5": "2026-09-30T09:42:29.994Z"
   },
-  "updated_at": "2026-12-01T10:22:30.152Z",
+  "updated_at": "2026-12-01T20:22:13.766Z",
   "meta": {
     "schema_version": 2,
     "storage": "GitHub repository",
