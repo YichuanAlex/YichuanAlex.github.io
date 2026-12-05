@@ -1,5 +1,5 @@
 {
-  "total_visits": 320,
+  "total_visits": 321,
   "unique_visitors": 204,
   "regions": {
     "JP / 13 / Tokyo": 23,
@@ -95,12 +95,13 @@
     "US / WI / Madison": 2,
     "US / Virginia / Leesburg": 1,
     "US / NC / Durham": 1,
-    "US / Florida / Ocoee": 1
+    "US / Florida / Ocoee": 1,
+    "US / Illinois / Glenview": 1
   },
   "countries": {
     "JP": 30,
     "SG": 94,
-    "US": 107,
+    "US": 108,
     "HK": 16,
     "GB": 2,
     "United States": 19,
@@ -120,6 +121,19 @@
     "DE": 6
   },
   "recent_visits": [
+    {
+      "time": "2026-12-05T02:52:11.420Z",
+      "country": "US",
+      "region": "Illinois",
+      "city": "Glenview",
+      "timezone": "America/Chicago",
+      "latitude": 37.751,
+      "longitude": -97.822,
+      "path": "/",
+      "referrer": "bing.com",
+      "device_type": "desktop",
+      "visitor": "6bb746876eff"
+    },
     {
       "time": "2026-12-05T02:26:17.482Z",
       "country": "US",
@@ -1406,19 +1420,6 @@
       "referrer": "Direct",
       "device_type": "desktop",
       "visitor": "c83cf06abca5"
-    },
-    {
-      "time": "2026-10-31T14:59:08.203Z",
-      "country": "US",
-      "region": "SC",
-      "city": "Seneca",
-      "timezone": "America/New_York",
-      "latitude": 34.6806,
-      "longitude": -82.9371,
-      "path": "/",
-      "referrer": "Direct",
-      "device_type": "desktop",
-      "visitor": "fefe519edb0a"
     }
   ],
   "daily_visits": {
@@ -1477,11 +1478,11 @@
     "2026-11-28": 1,
     "2026-12-01": 3,
     "2026-12-04": 2,
-    "2026-12-05": 2
+    "2026-12-05": 3
   },
   "pages": {
     "/visitor-insights.html": 4,
-    "/": 316
+    "/": 317
   },
   "referrers": {
     "Direct": 264,
@@ -1490,7 +1491,7 @@
     "com.linkedin.android": 1,
     "github.com": 1,
     "www.google.com": 4,
-    "bing.com": 5,
+    "bing.com": 6,
     "yichuanalex.github.io": 3,
     "scholar.google.com": 5,
     "google.com": 2,
@@ -1499,7 +1500,7 @@
     "www.bing.com": 3
   },
   "devices": {
-    "desktop": 231,
+    "desktop": 232,
     "mobile": 89
   },
   "visitor_hashes": {
@@ -1708,7 +1709,7 @@
     "48757d3f5df8ce49b653fa598ca1206c1e42c0bc46d566de659694d18819080b": "2026-10-01T14:08:48.107Z",
     "9fea41a6a2cbe605dc1bd4c5abf7987c0a6d492c458180fa19cc20a835e81ca5": "2026-09-30T09:42:29.994Z"
   },
-  "updated_at": "2026-12-05T02:26:17.482Z",
+  "updated_at": "2026-12-05T02:52:11.420Z",
   "meta": {
     "schema_version": 2,
     "storage": "GitHub repository",
