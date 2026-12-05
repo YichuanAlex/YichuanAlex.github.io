@@ -1,5 +1,5 @@
 {
-  "total_visits": 319,
+  "total_visits": 320,
   "unique_visitors": 204,
   "regions": {
     "JP / 13 / Tokyo": 23,
@@ -94,12 +94,13 @@
     "US / CA / Fremont": 1,
     "US / WI / Madison": 2,
     "US / Virginia / Leesburg": 1,
-    "US / NC / Durham": 1
+    "US / NC / Durham": 1,
+    "US / Florida / Ocoee": 1
   },
   "countries": {
     "JP": 30,
     "SG": 94,
-    "US": 106,
+    "US": 107,
     "HK": 16,
     "GB": 2,
     "United States": 19,
@@ -119,6 +120,19 @@
     "DE": 6
   },
   "recent_visits": [
+    {
+      "time": "2026-12-05T02:26:17.482Z",
+      "country": "US",
+      "region": "Florida",
+      "city": "Ocoee",
+      "timezone": "America/New_York",
+      "latitude": 37.751,
+      "longitude": -97.822,
+      "path": "/",
+      "referrer": "Direct",
+      "device_type": "desktop",
+      "visitor": "3bcff8d51135"
+    },
     {
       "time": "2026-12-05T02:26:03.569Z",
       "country": "US",
@@ -1405,19 +1419,6 @@
       "referrer": "Direct",
       "device_type": "desktop",
       "visitor": "fefe519edb0a"
-    },
-    {
-      "time": "2026-10-31T14:05:41.549Z",
-      "country": "US",
-      "region": "IA",
-      "city": "Council Bluffs",
-      "timezone": "America/Chicago",
-      "latitude": 41.2591,
-      "longitude": -95.8517,
-      "path": "/",
-      "referrer": "Direct",
-      "device_type": "desktop",
-      "visitor": "247837b221a0"
     }
   ],
   "daily_visits": {
@@ -1476,14 +1477,14 @@
     "2026-11-28": 1,
     "2026-12-01": 3,
     "2026-12-04": 2,
-    "2026-12-05": 1
+    "2026-12-05": 2
   },
   "pages": {
     "/visitor-insights.html": 4,
-    "/": 315
+    "/": 316
   },
   "referrers": {
-    "Direct": 263,
+    "Direct": 264,
     "weixin110.qq.com": 12,
     "www.linkedin.com": 18,
     "com.linkedin.android": 1,
@@ -1498,7 +1499,7 @@
     "www.bing.com": 3
   },
   "devices": {
-    "desktop": 230,
+    "desktop": 231,
     "mobile": 89
   },
   "visitor_hashes": {
@@ -1707,7 +1708,7 @@
     "48757d3f5df8ce49b653fa598ca1206c1e42c0bc46d566de659694d18819080b": "2026-10-01T14:08:48.107Z",
     "9fea41a6a2cbe605dc1bd4c5abf7987c0a6d492c458180fa19cc20a835e81ca5": "2026-09-30T09:42:29.994Z"
   },
-  "updated_at": "2026-12-05T02:26:03.569Z",
+  "updated_at": "2026-12-05T02:26:17.482Z",
   "meta": {
     "schema_version": 2,
     "storage": "GitHub repository",
