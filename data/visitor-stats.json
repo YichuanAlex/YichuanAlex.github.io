@@ -1,6 +1,6 @@
 {
-  "total_visits": 322,
-  "unique_visitors": 205,
+  "total_visits": 323,
+  "unique_visitors": 206,
   "regions": {
     "JP / 13 / Tokyo": 23,
     "SG / Unknown / Singapore": 94,
@@ -96,12 +96,13 @@
     "US / Virginia / Leesburg": 1,
     "US / NC / Durham": 1,
     "US / Florida / Ocoee": 1,
-    "US / Illinois / Glenview": 1
+    "US / Illinois / Glenview": 1,
+    "US / Colorado / Kremmling": 1
   },
   "countries": {
     "JP": 30,
     "SG": 94,
-    "US": 109,
+    "US": 110,
     "HK": 16,
     "GB": 2,
     "United States": 19,
@@ -121,6 +122,19 @@
     "DE": 6
   },
   "recent_visits": [
+    {
+      "time": "2026-12-09T15:40:37.369Z",
+      "country": "US",
+      "region": "Colorado",
+      "city": "Kremmling",
+      "timezone": "America/Denver",
+      "latitude": 37.751,
+      "longitude": -97.822,
+      "path": "/",
+      "referrer": "Direct",
+      "device_type": "desktop",
+      "visitor": "6520946069b8"
+    },
     {
       "time": "2026-12-09T15:39:22.603Z",
       "country": "US",
@@ -1407,19 +1421,6 @@
       "referrer": "Direct",
       "device_type": "desktop",
       "visitor": "b3ca8eec845b"
-    },
-    {
-      "time": "2026-11-01T16:15:08.264Z",
-      "country": "US",
-      "region": "GA",
-      "city": "Covington",
-      "timezone": "America/Chicago",
-      "latitude": 33.5325,
-      "longitude": -83.8547,
-      "path": "/",
-      "referrer": "Direct",
-      "device_type": "desktop",
-      "visitor": "94a09e23087e"
     }
   ],
   "daily_visits": {
@@ -1479,14 +1480,14 @@
     "2026-12-01": 3,
     "2026-12-04": 2,
     "2026-12-05": 3,
-    "2026-12-09": 1
+    "2026-12-09": 2
   },
   "pages": {
     "/visitor-insights.html": 4,
-    "/": 318
+    "/": 319
   },
   "referrers": {
-    "Direct": 265,
+    "Direct": 266,
     "weixin110.qq.com": 12,
     "www.linkedin.com": 18,
     "com.linkedin.android": 1,
@@ -1501,10 +1502,11 @@
     "www.bing.com": 3
   },
   "devices": {
-    "desktop": 233,
+    "desktop": 234,
     "mobile": 89
   },
   "visitor_hashes": {
+    "6520946069b8a3a53dcee8793682a3a9f619757307566be4745ab394f52e15ca": "2026-12-09T15:40:37.369Z",
     "4eb15236d57818e102fc971bea75ac806b91099775ac3491f8cbfdba3999d3e1": "2026-12-09T15:39:22.603Z",
     "34e9dfde785a4a91fda722fc03162e1b51404548f4aa0983984f43b4b72c812a": "2026-12-05T02:26:03.569Z",
     "9812d8a3d1ac9e92651822a76a9bdc73af6fa45af6b3a793908412c45c9baf3b": "2026-12-04T17:26:05.846Z",
@@ -1711,7 +1713,7 @@
     "48757d3f5df8ce49b653fa598ca1206c1e42c0bc46d566de659694d18819080b": "2026-10-01T14:08:48.107Z",
     "9fea41a6a2cbe605dc1bd4c5abf7987c0a6d492c458180fa19cc20a835e81ca5": "2026-09-30T09:42:29.994Z"
   },
-  "updated_at": "2026-12-09T15:39:22.603Z",
+  "updated_at": "2026-12-09T15:40:37.369Z",
   "meta": {
     "schema_version": 2,
     "storage": "GitHub repository",
