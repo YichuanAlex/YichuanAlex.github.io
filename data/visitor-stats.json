@@ -1,6 +1,6 @@
 {
-  "total_visits": 324,
-  "unique_visitors": 207,
+  "total_visits": 325,
+  "unique_visitors": 208,
   "regions": {
     "JP / 13 / Tokyo": 23,
     "SG / Unknown / Singapore": 94,
@@ -11,7 +11,7 @@
     "GB / England / London": 2,
     "US / WV / Wheeling": 1,
     "United States / Washington / Redmond": 1,
-    "US / VA / Boydton": 8,
+    "US / VA / Boydton": 9,
     "HK / Unknown / Hong Kong": 11,
     "US / CT / New Haven": 1,
     "US / NC / Cary": 1,
@@ -103,7 +103,7 @@
   "countries": {
     "JP": 30,
     "SG": 94,
-    "US": 111,
+    "US": 112,
     "HK": 16,
     "GB": 2,
     "United States": 19,
@@ -123,6 +123,19 @@
     "DE": 6
   },
   "recent_visits": [
+    {
+      "time": "2026-12-11T16:59:29.448Z",
+      "country": "US",
+      "region": "VA",
+      "city": "Boydton",
+      "timezone": "America/Los_Angeles",
+      "latitude": 36.66764,
+      "longitude": -78.3875,
+      "path": "/",
+      "referrer": "Direct",
+      "device_type": "desktop",
+      "visitor": "af78aa791a5c"
+    },
     {
       "time": "2026-12-10T05:07:36.481Z",
       "country": "US",
@@ -1409,19 +1422,6 @@
       "referrer": "www.linkedin.com",
       "device_type": "mobile",
       "visitor": "e416de0c4946"
-    },
-    {
-      "time": "2026-11-02T04:00:03.412Z",
-      "country": "United States",
-      "region": "California",
-      "city": "Los Angeles",
-      "timezone": "America/Los_Angeles",
-      "latitude": 34.0515,
-      "longitude": -118.2707,
-      "path": "/",
-      "referrer": "Direct",
-      "device_type": "mobile",
-      "visitor": "531d9c2702bf"
     }
   ],
   "daily_visits": {
@@ -1482,14 +1482,15 @@
     "2026-12-04": 2,
     "2026-12-05": 3,
     "2026-12-09": 2,
-    "2026-12-10": 1
+    "2026-12-10": 1,
+    "2026-12-11": 1
   },
   "pages": {
     "/visitor-insights.html": 4,
-    "/": 320
+    "/": 321
   },
   "referrers": {
-    "Direct": 267,
+    "Direct": 268,
     "weixin110.qq.com": 12,
     "www.linkedin.com": 18,
     "com.linkedin.android": 1,
@@ -1504,10 +1505,11 @@
     "www.bing.com": 3
   },
   "devices": {
-    "desktop": 235,
+    "desktop": 236,
     "mobile": 89
   },
   "visitor_hashes": {
+    "af78aa791a5cd30553b9a25f2f31ede35672d621e7a3d60c41dae1074017b549": "2026-12-11T16:59:29.448Z",
     "a3952e450b4f2bf959329f43e8ecb51f68ce005299bbf3ebcb102623e9a0dba1": "2026-12-10T05:07:36.481Z",
     "6520946069b8a3a53dcee8793682a3a9f619757307566be4745ab394f52e15ca": "2026-12-09T15:40:37.369Z",
     "4eb15236d57818e102fc971bea75ac806b91099775ac3491f8cbfdba3999d3e1": "2026-12-09T15:39:22.603Z",
@@ -1716,7 +1718,7 @@
     "48757d3f5df8ce49b653fa598ca1206c1e42c0bc46d566de659694d18819080b": "2026-10-01T14:08:48.107Z",
     "9fea41a6a2cbe605dc1bd4c5abf7987c0a6d492c458180fa19cc20a835e81ca5": "2026-09-30T09:42:29.994Z"
   },
-  "updated_at": "2026-12-10T05:07:36.481Z",
+  "updated_at": "2026-12-11T16:59:29.448Z",
   "meta": {
     "schema_version": 2,
     "storage": "GitHub repository",
