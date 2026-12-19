@@ -1,5 +1,5 @@
 {
-  "total_visits": 330,
+  "total_visits": 331,
   "unique_visitors": 213,
   "regions": {
     "JP / 13 / Tokyo": 23,
@@ -62,7 +62,7 @@
     "US / NC / Raleigh": 3,
     "KR / Incheon / Incheon": 1,
     "JP / 28 / Tokyo": 1,
-    "JP / Tokyo / Tokyo": 4,
+    "JP / Tokyo / Tokyo": 5,
     "United States / Utah / Salt Lake City": 1,
     "United States / Virginia / Boydton": 1,
     "Canada / Ontario / Toronto": 1,
@@ -102,7 +102,7 @@
     "US / IA / Ames": 1
   },
   "countries": {
-    "JP": 32,
+    "JP": 33,
     "SG": 94,
     "US": 115,
     "HK": 16,
@@ -124,6 +124,19 @@
     "DE": 6
   },
   "recent_visits": [
+    {
+      "time": "2026-12-19T14:04:09.286Z",
+      "country": "JP",
+      "region": "Tokyo",
+      "city": "Tokyo",
+      "timezone": "Asia/Tokyo",
+      "latitude": 23.75,
+      "longitude": 54.5,
+      "path": "/",
+      "referrer": "www.bing.com",
+      "device_type": "desktop",
+      "visitor": "7cd034c965ec"
+    },
     {
       "time": "2026-12-19T13:56:34.724Z",
       "country": "JP",
@@ -1410,19 +1423,6 @@
       "referrer": "Direct",
       "device_type": "mobile",
       "visitor": "7d4ab1457aa8"
-    },
-    {
-      "time": "2026-11-02T08:12:50.167Z",
-      "country": "SG",
-      "region": "Unknown",
-      "city": "Singapore",
-      "timezone": "Asia/Singapore",
-      "latitude": 1.2872,
-      "longitude": 103.8507,
-      "path": "/",
-      "referrer": "Direct",
-      "device_type": "mobile",
-      "visitor": "f6484e3a4a6d"
     }
   ],
   "daily_visits": {
@@ -1488,11 +1488,11 @@
     "2026-12-13": 1,
     "2026-12-15": 1,
     "2026-12-17": 1,
-    "2026-12-19": 2
+    "2026-12-19": 3
   },
   "pages": {
     "/visitor-insights.html": 4,
-    "/": 326
+    "/": 327
   },
   "referrers": {
     "Direct": 271,
@@ -1507,10 +1507,10 @@
     "google.com": 2,
     "cn.bing.com": 1,
     "lnkd.in": 1,
-    "www.bing.com": 4
+    "www.bing.com": 5
   },
   "devices": {
-    "desktop": 241,
+    "desktop": 242,
     "mobile": 89
   },
   "visitor_hashes": {
@@ -1728,7 +1728,7 @@
     "48757d3f5df8ce49b653fa598ca1206c1e42c0bc46d566de659694d18819080b": "2026-10-01T14:08:48.107Z",
     "9fea41a6a2cbe605dc1bd4c5abf7987c0a6d492c458180fa19cc20a835e81ca5": "2026-09-30T09:42:29.994Z"
   },
-  "updated_at": "2026-12-19T13:56:34.724Z",
+  "updated_at": "2026-12-19T14:04:09.286Z",
   "meta": {
     "schema_version": 2,
     "storage": "GitHub repository",
