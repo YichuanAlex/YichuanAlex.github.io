@@ -1,6 +1,6 @@
 {
-  "total_visits": 334,
-  "unique_visitors": 216,
+  "total_visits": 335,
+  "unique_visitors": 217,
   "regions": {
     "JP / 13 / Tokyo": 23,
     "SG / Unknown / Singapore": 94,
@@ -72,7 +72,7 @@
     "US / MI / Oak Park": 1,
     "TW / TPE / Taipei": 3,
     "CH / ZH / Zurich": 1,
-    "US / IN / West Lafayette": 2,
+    "US / IN / West Lafayette": 3,
     "US / NC / Apex": 1,
     "China / Shanghai / Shanghai": 1,
     "TW / TAO / Taoyuan": 1,
@@ -105,7 +105,7 @@
   "countries": {
     "JP": 33,
     "SG": 94,
-    "US": 116,
+    "US": 117,
     "HK": 16,
     "GB": 2,
     "United States": 19,
@@ -126,6 +126,19 @@
     "IN": 1
   },
   "recent_visits": [
+    {
+      "time": "2026-12-27T09:19:16.323Z",
+      "country": "US",
+      "region": "IN",
+      "city": "West Lafayette",
+      "timezone": "America/Indiana/Indianapolis",
+      "latitude": 40.4444,
+      "longitude": -86.9256,
+      "path": "/",
+      "referrer": "www.linkedin.com",
+      "device_type": "desktop",
+      "visitor": "27ad59c89a16"
+    },
     {
       "time": "2026-12-22T22:58:56.771Z",
       "country": "TW",
@@ -1412,19 +1425,6 @@
       "referrer": "Direct",
       "device_type": "desktop",
       "visitor": "7062816152e6"
-    },
-    {
-      "time": "2026-11-02T10:15:16.287Z",
-      "country": "SG",
-      "region": "Unknown",
-      "city": "Singapore",
-      "timezone": "Asia/Singapore",
-      "latitude": 1.2872,
-      "longitude": 103.8507,
-      "path": "/",
-      "referrer": "Direct",
-      "device_type": "mobile",
-      "visitor": "f6484e3a4a6d"
     }
   ],
   "daily_visits": {
@@ -1492,16 +1492,17 @@
     "2026-12-17": 1,
     "2026-12-19": 3,
     "2026-12-20": 2,
-    "2026-12-22": 1
+    "2026-12-22": 1,
+    "2026-12-27": 1
   },
   "pages": {
     "/visitor-insights.html": 4,
-    "/": 330
+    "/": 331
   },
   "referrers": {
     "Direct": 272,
     "weixin110.qq.com": 12,
-    "www.linkedin.com": 21,
+    "www.linkedin.com": 22,
     "com.linkedin.android": 1,
     "github.com": 1,
     "www.google.com": 4,
@@ -1514,10 +1515,11 @@
     "www.bing.com": 5
   },
   "devices": {
-    "desktop": 244,
+    "desktop": 245,
     "mobile": 90
   },
   "visitor_hashes": {
+    "27ad59c89a16dec44d0b4873037c7ba7614d220f4395c7d3ec9cfe5b133e048b": "2026-12-27T09:19:16.323Z",
     "464f99b288df9ccfb23972be043401f868574a9361f320d2093a6cf9acc3b374": "2026-12-22T22:58:56.771Z",
     "0e27afb9bf3a6556fcc739a011dfa624b4aa44e1502d57835444f6d8c188df44": "2026-12-20T14:31:12.264Z",
     "2e4fba96169e75f4b835877da0d66511e4b87796d39690785347b6ea709e82f4": "2026-12-20T01:01:05.689Z",
@@ -1735,7 +1737,7 @@
     "48757d3f5df8ce49b653fa598ca1206c1e42c0bc46d566de659694d18819080b": "2026-10-01T14:08:48.107Z",
     "9fea41a6a2cbe605dc1bd4c5abf7987c0a6d492c458180fa19cc20a835e81ca5": "2026-09-30T09:42:29.994Z"
   },
-  "updated_at": "2026-12-22T22:58:56.771Z",
+  "updated_at": "2026-12-27T09:19:16.323Z",
   "meta": {
     "schema_version": 2,
     "storage": "GitHub repository",
